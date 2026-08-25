@@ -57,12 +57,11 @@ Orientações para os arquivos do mini game:
   - Nodo do mini game nomeado como `mini_game_nome_jogo.tscn`
   - Criar outras pastas dentro da pasta do mini game para manter essa organização
 
-**!! IMPORTANTE !!**
-------
-
-Para o mini game estar presente no jogo, tem que ser adicionado a lista de mini games.
-
-Adicionar o **MiniGameRes** dentro da `lista_mini_games_res.tres` na pasta `Scene/Gerenciador de Jogo`
+> #### **!! IMPORTANTE !!**
+> 
+> Para o mini game estar presente no jogo, tem que ser adicionado a lista de mini games.
+> 
+> Adicionar o **MiniGameRes** dentro da `lista_mini_games_res.tres` na pasta `Scene/Gerenciador de Jogo`
 ___
 </details>
 
@@ -123,14 +122,13 @@ Sendo o *Window* o equivalente ao **Navegador Conteúdo**
 
 Nodo e sub-nodos que gerenciam o funcionamento da partida.
 
-**!! IMPORTANTE !!**
-------
-
-Contêm `lista_mini_games_res.tres` com os **MiniGameRes** dos mini games que vão ser chamados durante a partida.
-
-Contêm `lista_anuncios.tres` com a lista de `ImagemAnucio` que vão aparecer dentro dos pop ups durante a partida.
-
-Contêm `GerenciadorGlobal.gd` dentro da pasta `scripts`
+> #### **!! IMPORTANTE !!**
+>
+> Contêm `lista_mini_games_res.tres` com os **MiniGameRes** dos mini games que vão ser chamados durante a partida.
+>
+> Contêm `lista_anuncios.tres` com a lista de `ImagemAnucio` que vão aparecer dentro dos pop ups durante a partida.
+>
+> Contêm `GerenciadorGlobal.gd` dentro da pasta `scripts`
 
 ## Anúncios
 
@@ -138,11 +136,10 @@ Cena do **Pop Up do anúncio**. Janela que contém a sprite (gif) do anúncio qu
 
 Script da classe `ImagemAnucio`, que o nodo que pai da cena precisa ter para ser mostrado corretamente dentro do **Pop Up do anúncio**. 
 
-**!! IMPORTANTE !!**
-------
-
-Para adicionar uma nova "imagem" na partida, a cena com o nodo pai do tipo `ImagemAnucio` deve ser adicionado a lista de anúncios.
-
-Adicionar a cena com nodo pai do tipo `ImagemAnucio` dentro da `lista_anuncios.tres` na pasta `Scene/Gerenciador de Jogo`
+> #### **!! IMPORTANTE !!**
+>
+> Para adicionar uma nova "imagem" na partida, a cena com o nodo pai do tipo `ImagemAnucio` deve ser adicionado a lista de anúncios.
+>
+> Adicionar a cena com nodo pai do tipo `ImagemAnucio` dentro da `lista_anuncios.tres` na pasta `Scene/Gerenciador de Jogo`
 
 </details>
